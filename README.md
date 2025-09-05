@@ -17,6 +17,8 @@ Tasks saved in local storage (so they remain after page refresh)
 
 Simple and clean UI with responsive design
 
+
+
 🛠️ Technologies Used
 
 HTML5 – Structure
@@ -24,6 +26,7 @@ HTML5 – Structure
 CSS3 – Styling and animations
 
 JavaScript (ES6) – Functionality and local storage
+
 
 Project Structure
 To-Do-App/
