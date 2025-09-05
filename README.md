@@ -28,7 +28,8 @@ CSS3 – Styling and animations
 JavaScript (ES6) – Functionality and local storage
 
 
-Project Structure
+📂Project Structure
+
 To-Do-App/
 │── index.html
 │── style.css
